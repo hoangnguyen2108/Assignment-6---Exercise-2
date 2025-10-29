@@ -1,0 +1,8 @@
+LIBUTILS_1.0 {
+    global: printUtilsVersion;
+}; 
+LIBUTILS_2.0 {
+    global: printUtilsVersion;
+};
+
+
